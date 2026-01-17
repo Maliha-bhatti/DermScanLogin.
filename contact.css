@@ -1,0 +1,137 @@
+:root {
+    --primary: #1abc9c;       /* light green navbar */
+    --secondary: #00b894;     /* hover / active link */
+    --accent: #00b894;        /* buttons */
+    --light-text: #ffffff;     /* navbar text */
+    --bg: #f0f2f5;
+    --shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* ================= BODY ================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: #2c3e50;
+}
+/* ================= DARK MODE ================= */
+body.dark-mode {
+    background: #121212;
+    color: #fff;
+}
+
+body.dark-mode .navbar {
+    background: #116644;  /* dark green navbar in dark mode */
+}
+
+body.dark-mode .nav-links a,
+body.dark-mode .nav-links a.active,
+body.dark-mode .nav-links a:hover {
+    color: #fff;
+    background: #198754;   /* hover / active dark green */
+}
+
+body.dark-mode .contact-card,
+body.dark-mode .contact-info {
+    background: #1f3a2f;  /* dark green card background */
+    color: #d1d1d1;       /* text color */
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background: #2c3e36;  /* dark input fields */
+    color: #fff;
+    border: 1px solid #444;
+}
+
+body.dark-mode .btn-primary {
+    background: #198754;  /* dark green button */
+    color: #fff;
+}
+
+body.dark-mode .btn-primary:hover {
+    background: #116644;
+}
+
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: var(--primary);
+    color: var(--light-text);
+}
+
+.logo img { height: 40px; }
+
+.nav-links a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a.active { background: var(--secondary); }
+
+.hamburger { display: none; }
+
+/* ================= HEADER ================= */
+.header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* ================= CONTACT SECTION ================= */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.contact-card, .contact-info {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    flex: 1 1 300px;
+}
+
+/* FORM ELEMENTS */
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contact-card button.btn-primary {
+    background: var(--accent);
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.contact-card button.btn-primary:hover {
+    background: var(--secondary);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .hamburger { display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
+    .nav-links { display: none; flex-direction: column; background: var(--primary); position: absolute; top: 60px; right: 0; width: 200px; padding: 15px; border-radius: 6px; }
+    .nav-links.show { display: flex; }
+    .nav-links a { margin: 10px 0; }
+    .contact-section { flex-direction: column; align-items: center; }
+}

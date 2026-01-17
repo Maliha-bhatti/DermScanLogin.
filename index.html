@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - DermScan</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Login Box -->
+        <div class="login-box">
+            <div class="login-header">
+                <h1 class="login-title">DermScan</h1>
+                <p class="login-subtitle">Skin Disease Detection</p>
+            </div>
+
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="form-remember">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <button type="submit" class="btn-login">Sign In</button>
+            </form>
+
+            <div class="login-footer">
+                <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+                <p><a href="#">Forgot Password?</a></p>
+            </div>
+        </div>
+
+        <!-- Side Panel -->
+        <div class="login-side">
+            <div class="login-side-content">
+                <!-- LOGO -->
+                <div class="side-logo">
+                    <img src="https://img.freepik.com/premium-vector/acne-skin-medical-examination-problem-skin-through-magnifying-glass-salon-procedures-skin_101969-2661.jpg?w=740" alt="DermScan Logo">
+                </div>
+
+                <h2>Welcome Back</h2>
+                <p>Sign in to access your skin health analysis and medical records.</p>
+                <ul class="login-features">
+                    <li>✓ Quick Analysis</li>
+                    <li>✓ Secure Records</li>
+                    <li>✓ Doctor Review</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
+

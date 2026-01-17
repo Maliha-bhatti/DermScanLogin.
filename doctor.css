@@ -1,0 +1,182 @@
+:root {
+    --primary: #1abc9c;
+    --secondary: #00b894;
+    --dark: #2c3e50;
+    --light: #fff;
+    --bg: #f0f2f5;
+    --shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--dark);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: var(--primary);
+    color: #fff;
+    position: sticky;
+    top: 0;
+}
+
+.logo img { height: 40px; }
+
+.nav-links a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: var(--secondary);
+}
+
+.hamburger { display: none; }
+
+/* PROFILE */
+.profile-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.status.available {
+    background: #2ecc71;
+    padding: 6px 15px;
+    color: #fff;
+    border-radius: 20px;
+}
+
+/* PATIENT CARDS */
+.patients-section {
+    padding: 20px;
+}
+
+.patient-card {
+    background: #a2f5bf;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: var(--shadow);
+}
+
+.patient-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.pending {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+.btn {
+    margin-left: auto;
+    background: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* CASE DETAILS */
+.case-section {
+    padding: 20px;
+}
+
+.case-box {
+    display: flex;
+    gap: 20px;
+    background: #00b894;
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.case-box img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+/* AI */
+.ai-section {
+    padding: 20px;
+}
+
+.ai-card {
+    background: linear-gradient(135deg, #a2f5bf, #00b894);
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* FORM */
+.form-section {
+    padding: 20px;
+}
+
+.form-section input,
+.form-section textarea,
+.form-section select {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-primary {
+    background: #00b894;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* ================= DARK MODE ================= */
+body.dark-mode {
+    background: #121212;
+    color: #ffffff;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+    background: #1e1e1e;
+}
+
+/* Cards */
+body.dark-mode .patient-card,
+body.dark-mode .ai-card,
+body.dark-mode .case-box {
+    background: #2c2c2c;
+    color: #ffffff;
+}
+
+/* Inputs */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+/* Buttons */
+body.dark-mode .btn,
+body.dark-mode .btn-primary {
+    background: #00b894;
+    color: #ffffff;
+}

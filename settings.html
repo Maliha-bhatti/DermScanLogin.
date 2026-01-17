@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Settings - DermScan</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="https://img.freepik.com/premium-vector/acne-skin-medical-examination-problem-skin_101969-2661.jpg?w=740" alt="Logo">
+    </div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+        <a href="patient.html">Patient</a>
+        <a href="doctor.html">Doctor</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="settings.html" class="active">Settings</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="nav-actions">
+        <button id="toggleMode">🌙</button>
+        <div class="hamburger" id="hamburger">
+            <div></div><div></div><div></div>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= SETTINGS HEADER ================= -->
+<section class="header">
+    <h2>Settings ⚙️</h2>
+    <p>Manage your profile, privacy, notifications, and preferences.</p>
+</section>
+
+<!-- ================= SETTINGS FORM ================= -->
+<section class="settings-section">
+
+    <!-- PROFILE SETTINGS -->
+    <div class="settings-card">
+        <h3>Profile Settings</h3>
+        <input type="text" placeholder="Full Name" value="John Doe">
+        <input type="email" placeholder="Email" value="john@example.com">
+        <input type="number" placeholder="Age" value="28">
+        <select>
+            <option selected>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        <input type="file" placeholder="Profile Picture">
+    </div>
+
+    <!-- CHANGE PASSWORD -->
+    <div class="settings-card">
+        <h3>Change Password</h3>
+        <input type="password" placeholder="Current Password">
+        <input type="password" placeholder="New Password">
+        <input type="password" placeholder="Confirm New Password">
+        <button class="btn-primary">Update Password (UI Only)</button>
+    </div>
+
+    <!-- NOTIFICATIONS -->
+    <div class="settings-card">
+        <h3>Notification Settings</h3>
+        <label><input type="checkbox" checked> Email Notifications</label>
+        <label><input type="checkbox"> Appointment Reminders</label>
+        <label><input type="checkbox" checked> New Report Alerts</label>
+    </div>
+
+    <!-- PRIVACY -->
+    <div class="settings-card">
+        <h3>Privacy & Data Control</h3>
+        <label><input type="checkbox" checked> Allow AI Analysis of Images</label>
+        <label><input type="checkbox" checked> Share Reports with Doctor</label>
+        <label><input type="checkbox"> Save History for Future Diagnosis</label>
+    </div>
+
+    <!-- THEME -->
+    <div class="settings-card">
+        <h3>Theme Preferences</h3>
+        <p>Dark / Light mode toggle is available on top navbar.</p>
+    </div>
+
+    <!-- ACCOUNT ACTIONS -->
+    <div class="settings-card">
+        <h3>Account Actions</h3>
+        <button class="btn-primary">Logout</button>
+        <button class="btn-primary" disabled>Delete Account (Disabled)</button>
+    </div>
+
+</section>
+
+<script src="settings.js"></script>
+</body>
+</html>

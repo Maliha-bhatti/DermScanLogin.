@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DermScan - Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+        <div class="logo">
+            <img src="https://img.freepik.com/premium-vector/acne-skin-medical-examination-problem-skin-through-magnifying-glass-salon-procedures-skin_101969-2661.jpg?w=740" alt="DermScan Logo">
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="home.html" class="active">Home</a>
+            <a href="patient.html">Patient</a>
+            <a href="doctor.html">Doctor</a>
+            <a href="suggestions.html">Suggestions</a>
+            <a href="settings.html">Settings</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="toggleMode">🌙</button>
+            <div class="hamburger" id="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </nav>
+
+
+<!-- ================= WELCOME SECTION ================= -->
+<section class="welcome-box">
+    <h2>Welcome Back! 👋</h2>
+    <p>Check your skin analysis and medical records below.</p>
+    <button class="btn-primary">Start Scan</button>
+    <input type="file" id="fileInput" style="display:none" multiple>
+</section>
+
+<!-- ================= DISEASE CARDS ================= -->
+<section class="diseases-section">
+    <h2>Common Skin Diseases</h2>
+    <div class="diseases-grid">
+        <div class="disease-card">Acne</div>
+        <div class="disease-card">Eczema</div>
+        <div class="disease-card">Psoriasis</div>
+        <div class="disease-card">Rosacea</div>
+        <div class="disease-card">Melanoma</div>
+        <div class="disease-card">Vitiligo</div>
+    </div>
+</section>
+
+<script src="home.js"></script>
+</body>
+</html>
+

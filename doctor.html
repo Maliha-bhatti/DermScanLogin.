@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Dashboard - DermScan</title>
+    <link rel="stylesheet" href="doctor.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="https://img.freepik.com/premium-vector/acne-skin-medical-examination-problem-skin-through-magnifying-glass-salon-procedures-skin_101969-2661.jpg?w=740">
+    </div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+        <a href="patient.html">Patient</a>
+        <a href="doctor.html" class="active">Doctor</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="settings.html">Settings</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="nav-actions">
+        <button id="toggleMode">🌙</button>
+        <div class="hamburger" id="hamburger">
+            <div></div><div></div><div></div>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= DOCTOR PROFILE ================= -->
+<section class="profile-section">
+    <h2>Welcome, Dr. Sarah Khan 👩‍⚕️</h2>
+    <p>Dermatologist | 8 Years Experience</p>
+    <span class="status available">Available</span>
+</section>
+
+<!-- ================= PATIENT REQUESTS ================= -->
+<section class="patients-section">
+    <h2>Pending Patient Cases</h2>
+
+    <div class="patient-card" onclick="openCase()">
+        <img src="https://img.freepik.com/free-photo/androgynous-avatar-non-binary-queer-person_23-2151100221.jpg">
+        <div>
+            <h3>John Doe</h3>
+            <p>Age: 28</p>
+            <p>Status: <span class="pending">Pending</span></p>
+        </div>
+        <button class="btn">View Case</button>
+    </div>
+
+    <div class="patient-card">
+        <img src="https://img.freepik.com/free-photo/young-woman-portrait_23-2149032527.jpg">
+        <div>
+            <h3>Ayesha Ali</h3>
+            <p>Age: 22</p>
+            <p>Status: <span class="pending">Pending</span></p>
+        </div>
+        <button class="btn">View Case</button>
+    </div>
+</section>
+
+<!-- ================= CASE DETAILS ================= -->
+<section class="case-section">
+    <h2>Patient Case Details</h2>
+
+    <div class="case-box">
+        <img src="https://www.rinkykapoor.com/wp-content/uploads/2017/07/Suffering-from-skin-disease-Consult-Dr.-Rinky-Kapoor-The-best-dermatologist-in-mumbai-India.png">
+
+        <div class="case-info">
+            <p><strong>Symptoms:</strong></p>
+            <ul>
+                <li>Redness</li>
+                <li>Itching</li>
+                <li>Dry skin</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ================= AI RESULT ================= -->
+<section class="ai-section">
+    <h2>AI Prediction (Prototype)</h2>
+    <div class="ai-card">
+        <p><strong>Disease:</strong> Acne</p>
+        <p><strong>Confidence:</strong> 87%</p>
+        <p><strong>Severity:</strong> Mild</p>
+    </div>
+</section>
+
+<!-- ================= DOCTOR NOTES ================= -->
+<section class="form-section">
+    <h2>Doctor Diagnosis & Notes</h2>
+
+    <input type="text" placeholder="Confirmed Disease">
+    <textarea placeholder="Doctor notes..."></textarea>
+
+    <h3>Treatment / Prescription</h3>
+    <input type="text" placeholder="Medicine Name">
+    <input type="text" placeholder="Usage Instructions">
+    <input type="text" placeholder="Duration">
+
+    <h3>Case Status</h3>
+    <select>
+        <option>Pending</option>
+        <option>Under Review</option>
+        <option>Completed</option>
+    </select>
+
+    <button class="btn-primary">Save (UI Only)</button>
+</section>
+
+<script src="doctor.js"></script>
+</body>
+</html>

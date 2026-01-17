@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard - DermScan</title>
+    <link rel="stylesheet" href="patient.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://img.freepik.com/premium-vector/acne-skin-medical-examination-problem-skin-through-magnifying-glass-salon-procedures-skin_101969-2661.jpg?w=740" alt="DermScan Logo">
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="home.html">Home</a>
+            <a href="patient.html" class="active">Patient</a>
+            <a href="doctor.html">Doctor</a>
+            <a href="suggestions.html">Suggestions</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="settings.html">Settings</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="toggleMode">🌙</button>
+            <div class="hamburger" id="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= WELCOME / PROFILE ================= -->
+    <section class="welcome-box">
+        <h2>Welcome, John Doe 👋</h2>
+        <div class="profile-card">
+            <img src="https://img.freepik.com/free-photo/androgynous-avatar-non-binary-queer-person_23-2151100221.jpg" alt="Patient Avatar">
+            <div class="profile-info">
+                <p><strong>Name:</strong> John Doe</p>
+                <p><strong>Age:</strong> 28</p>
+                <p><strong>Blood Group:</strong> O+</p>
+                <p><strong>Last Visit:</strong> 10 Jan 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= QUICK STATS ================= -->
+    <section class="stats-section">
+        <h2>Quick Stats</h2>
+        <div class="stats-grid">
+            <div class="stats-card">
+                <h3>Upcoming Appointments</h3>
+                <p>2</p>
+            </div>
+            <div class="stats-card">
+                <h3>Total Treatments</h3>
+                <p>5</p>
+            </div>
+            <div class="stats-card">
+                <h3>Total Bills Paid</h3>
+                <p>$120</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= APPOINTMENTS TIMELINE ================= -->
+    <section class="timeline-section">
+        <h2>Appointments Timeline</h2>
+        <ul class="timeline">
+            <li>
+                <span class="date">15 Jan</span>
+                Consultation with Dr. Smith
+                <span class="status completed">Completed</span>
+            </li>
+            <li>
+                <span class="date">22 Jan</span>
+                Skin Checkup
+                <span class="status pending">Pending</span>
+            </li>
+            <li>
+                <span class="date">30 Jan</span>
+                Follow-up Appointment
+                <span class="status cancelled">Cancelled</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- ================= SUGGESTIONS / TIPS ================= -->
+    <section class="suggestions-section">
+        <h2>Suggestions & Tips</h2>
+        <div class="suggestion-card">🍎 Diet: Drink more water</div>
+        <div class="suggestion-card">🏃 Exercise: Light cardio 3x/week</div>
+        <div class="suggestion-card">💊 Medication: Apply prescribed cream daily</div>
+    </section>
+
+    <!-- ================= SCAN / UPLOAD ================= -->
+    <section class="scan-section">
+        <h2>Scan / Upload Reports</h2>
+        <button class="btn-primary" id="startScan">Start Scan / Upload</button>
+        <input type="file" id="fileInput" multiple style="display:none;">
+    </section>
+
+    <script src="patient.js"></script>
+</body>
+</html>
+

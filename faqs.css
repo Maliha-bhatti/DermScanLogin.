@@ -1,0 +1,127 @@
+:root {
+    --primary: #1abc9c;
+    --secondary: #00b894;
+    --dark: #2c3e50;
+    --light: #ffffff;
+    --bg: #f0f2f5;
+    --shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+/* ================= BODY ================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--dark-text);
+    transition: 0.3s;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: var(--primary);
+    color: var(--light-text);
+}
+
+.logo img { height: 40px; }
+
+.nav-links a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a.active { background: var(--secondary); }
+
+.hamburger { display: none; }
+
+/* ================= HEADER ================= */
+.header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* ================= FAQ SECTION ================= */
+.faqs-section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* ================= FAQ CARDS ================= */
+.faq-card {
+    background: linear-gradient(135deg, #1f8550, #116644); /* dark green gradient */
+    color: #fff;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faq-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* ================= ACCORDION (QUESTIONS) ================= */
+.accordion {
+    background: none;
+    color: #a3c293;  /* darker green question text */
+    cursor: pointer;
+    padding: 20px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.accordion:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* ================= PANEL (ANSWERS) ================= */
+.panel {
+    padding: 0 20px 20px;
+    background: rgba(255,255,255,0.05);
+    display: none;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #7a9a72; /* deep green answer text */
+}
+
+/* ================= DARK MODE ================= */
+body.dark-mode {
+    background: #121212;
+    color: #fff;
+}
+
+body.dark-mode .faq-card {
+    background: #0f3d2f; /* dark green cards */
+}
+
+body.dark-mode .panel {
+    background: #18412e; /* slightly lighter dark green */
+    color: #66785a;      /* muted deep green for answers */
+}
+
+body.dark-mode .accordion {
+    color: #8aa16f; /* slightly lighter dark green for questions */
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .hamburger { display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
+    .nav-links { display: none; flex-direction: column; background: var(--primary); position: absolute; top: 60px; right: 0; width: 200px; padding: 15px; border-radius: 6px; }
+    .nav-links.show { display: flex; }
+    .nav-links a { margin: 10px 0; }
+}
